@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* tiro-bangla-regular - latin_bengali */
+@font-face {
+	font-family: 'Tiro Bangla';
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url('../fonts/tiro-bangla-v6-latin_bengali-regular.eot'); /* IE9 Compat Modes */
+	src: local(''),
+		 url('../fonts/tiro-bangla-v6-latin_bengali-regular.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+		 url('../fonts/tiro-bangla-v6-latin_bengali-regular.woff2') format('woff2'), /* Super Modern Browsers */
+		 url('../fonts/tiro-bangla-v6-latin_bengali-regular.woff') format('woff'), /* Modern Browsers */
+		 url('../fonts/tiro-bangla-v6-latin_bengali-regular.ttf') format('truetype'), /* Safari, Android, iOS */
+		 url('../fonts/tiro-bangla-v6-latin_bengali-regular.svg#TiroBangla') format('svg'); /* Legacy iOS */
+  }
+  
+  
+  body{
+	font-family: 'Tiro Bangla', serif;
+  }
+  body.dark{
+	@apply bg-slate-900;
+  }
+  /* width */
+::-webkit-scrollbar {
+	width: 3px;
+  }
+  
+  ::-webkit-scrollbar-track {
+	background: transparent; 
+	
+  }
+  
+  /* Handle */
+  ::-webkit-scrollbar-thumb {
+	background-color: rgb(80, 80, 80);
+	border-radius:4px;
+  }
+  .row-heading{
+	writing-mode: unset;
+  }
+  @media (min-width: 768px) {
+	.row-heading{
+		writing-mode: vertical-lr;
+	  }
+  }
+  .no-scroll{
+	@apply h-screen overflow-hidden;
+  }
+  
+  
